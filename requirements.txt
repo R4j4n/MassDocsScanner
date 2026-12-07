@@ -1,0 +1,9 @@
+# MassDocsScanner runtime dependencies (Python 3.11+)
+# Headless OpenCV: same camera/imaging code, but no bundled Qt that could clash with PySide6.
+opencv-python-headless>=4.9
+numpy>=1.26
+Pillow>=10.0
+img2pdf>=0.5
+PySide6>=6.6
+# Tests
+pytest>=8.0

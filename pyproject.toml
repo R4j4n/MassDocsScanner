@@ -1,0 +1,19 @@
+[project]
+name = "massdocsscanner"
+version = "0.1.0"
+description = "Fast handheld batch scanning of paper documents on macOS"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "opencv-python-headless>=4.9",
+    "numpy>=1.26",
+    "Pillow>=10.0",
+    "img2pdf>=0.5",
+    "PySide6>=6.6",
+]
+
+[dependency-groups]
+dev = ["pytest>=8.0"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
